@@ -37,8 +37,8 @@ npm install
 
 3. Create a .env file in /backend
 PORT=5000
-MONGO_URI=mongodb+srv://arshadsahabdeen05_db_user:kILDevdRckGlFF9l@devsphere.x5nn2eg.mongodb.net/devsphere
-JWT_SECRET=your_jwt_secret_key
+MONGO_URI=<your-mongodb-connection-string>
+JWT_SECRET=<generate-a-long-random-secret>
 CLIENT_ORIGIN=http://localhost:3000
 
 4. Start the server
@@ -136,8 +136,8 @@ message	Server → Client	Receive new message
 message:sent	Server → Client	Acknowledgment of sent message
 🧾 Example Environment (dev)
 PORT=5000
-MONGO_URI=mongodb://127.0.0.1:27017/devsphere
-JWT_SECRET=mydevsecret
+MONGO_URI=<your-mongodb-connection-string>
+JWT_SECRET=<generate-a-long-random-secret>
 CLIENT_ORIGIN=http://localhost:3000
 
 ✅ Testing in Postman
